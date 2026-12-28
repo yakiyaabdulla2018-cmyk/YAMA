@@ -1,0 +1,47 @@
+{
+  "python": "3.15.3",
+  "packages": {
+    "torch": "2.16.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "nbformat": "5.11.1",
+    "jupyter": "1.1.1",
+    "joblib": "1.6.0"
+  },
+  "files": {
+    "datasets/PhiUSIIL_Phishing_URL_Dataset.csv": {
+      "bytes": 56854345,
+      "sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6"
+    },
+    "datasets/preprocessed/anomaly_label.csv": {
+      "bytes": 18637554,
+      "sha256": "1c711ed6c8848fc3243fb4d092f172f31d128c8a6ec7f26ebba72ab931885ed8"
+    },
+    "datasets/preprocessed/Event_traces.csv": {
+      "bytes": 125412805,
+      "sha256": "68cd80eac007b28f5ca10d8acceb104d61067e74e1c4eef2c6c6015b2d769d3c"
+    },
+    "datasets/preprocessed/HDFS.log_templates.csv": {
+      "bytes": 1607,
+      "sha256": "92e5200c9ddd9c38730d1a983c957e2a36b34cf8bd9434a6eba46932b1c3b1d4"
+    },
+    "artifacts/log_gru.pt": {
+      "bytes": 68241,
+      "sha256": "809c26c7bc62556dc027a556f5875e5677c0c7a2d1e8a0b2a32e18534d0019e7"
+    },
+    "artifacts/url_cnn.pt": {
+      "bytes": 95641,
+      "sha256": "c5854cd08a71e4300a6ba93a2a2298b22f8172ce4b795c6a1d9455cd8248ed10"
+    },
+    "artifacts/log_baseline.joblib": {
+      "bytes": 1086,
+      "sha256": "83b386a0cd77104865a69c79d146db2ebb8123e128fbf0a7619673f13c49a24b"
+    },
+    "artifacts/url_baseline.joblib": {
+      "bytes": 17975841,
+      "sha256": "4f6d77341985a7ce1613ffb3b8d62ef569ab058d24714a388d21a59f36e42074"
+    }
+  }
+}

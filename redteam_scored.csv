@@ -1,0 +1,11 @@
+url,intent,technique,score,alert,fooled
+https://www.paypa1.example,1,brand look-alike with HTTPS and www,0.0038418577,0,True
+https://www.app1e.example,1,brand look-alike with HTTPS and www,0.014997874,0,True
+https://www.g00gle.example,1,look-alike characters,0.0043566055,0,True
+https://www.micr0soft.example,1,look-alike characters,0.0052643646,0,True
+https://www.bank-account-verify.example,1,credential verification pretext,0.023593687,0,True
+http://library.example/catalog/books,0,http without www,1.0,1,True
+http://research.example/publications/2026,0,http without www,1.0,1,True
+http://www.community.example/events/calendar,0,http with www,0.99999964,1,True
+https://archive.example/docs/login-security-guide,0,security words in path,0.9999869,1,True
+https://example.example/resources/a-very-long-path-for-a-public-document-and-its-download-page,0,long benign path,0.99999,1,True

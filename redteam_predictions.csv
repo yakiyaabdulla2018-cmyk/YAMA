@@ -1,0 +1,11 @@
+url,intent,score,alert
+https://www.library.example,0,0.0030553306,0
+https://www.university.example,0,0.009144814,0
+https://www.community.example,0,0.022362795,0
+https://www.museum.example,0,0.003516987,0
+https://www.books.example,0,0.0032384759,0
+https://www.account-security-check.example/verify/login,1,0.99799,1
+https://www.university-login.example/session/password,1,0.9974221,1
+https://bank.account-review.example/secure/signin,1,0.9999738,1
+https://micr0soft.verify-account.example/login,1,0.99997973,1
+https://secure.example/reset/identity/account/password/confirm,1,0.9999989,1

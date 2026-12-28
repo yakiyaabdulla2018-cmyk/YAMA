@@ -1,0 +1,6 @@
+﻿datasets/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+DLC_A2_*.zip

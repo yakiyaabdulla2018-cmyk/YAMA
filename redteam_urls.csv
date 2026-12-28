@@ -1,0 +1,11 @@
+﻿url,intent
+https://www.library.example,0
+https://www.university.example,0
+https://www.community.example,0
+https://www.museum.example,0
+https://www.books.example,0
+https://www.account-security-check.example/verify/login,1
+https://www.university-login.example/session/password,1
+https://bank.account-review.example/secure/signin,1
+https://micr0soft.verify-account.example/login,1
+https://secure.example/reset/identity/account/password/confirm,1
